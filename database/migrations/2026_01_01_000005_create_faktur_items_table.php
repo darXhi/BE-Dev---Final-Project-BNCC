@@ -12,8 +12,8 @@ return new class extends Migration
             $table->id();
             $table->foreignId('faktur_id')->constrained()->cascadeOnDelete();
             $table->foreignId('barang_id')->nullable()->constrained()->nullOnDelete();
-            $table->string('nama_kategori'); // snapshot at time of purchase
-            $table->string('nama_barang');   // snapshot at time of purchase
+            $table->string('nama_kategori'); 
+            $table->string('nama_barang');   
             $table->unsignedInteger('quantity');
             $table->unsignedBigInteger('harga_satuan');
             $table->unsignedBigInteger('subtotal');
